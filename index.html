@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PixelForge — Powerful tools for every file</title>
+<meta name="description" content="Convert PDFs, remove backgrounds, and compress images — all in one simple workspace." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<header class="navbar">
+  <div class="navbar-inner container">
+    <button class="logo" id="logo-home-btn" aria-label="PixelForge home">
+      <span class="logo-mark"><span class="logo-mark-dot"></span></span>
+      <span class="logo-text">PixelForge</span>
+    </button>
+
+    <nav class="nav-links">
+      <button class="nav-link" data-nav="home">Tools</button>
+      <a class="nav-link" href="#pricing">Pricing</a>
+      <a class="nav-link" href="#features">Features</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">
+        <i data-lucide="sun" class="icon-sun"></i>
+        <i data-lucide="moon" class="icon-moon"></i>
+      </button>
+      <button class="btn btn-ghost">Sign In</button>
+      <button class="btn btn-primary" data-nav="tool">Get Started</button>
+    </div>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+      <i data-lucide="menu"></i>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <button class="nav-link" data-nav="home">Tools</button>
+    <button class="nav-link" id="mobile-theme-toggle">Toggle theme</button>
+    <button class="btn btn-primary btn-block" data-nav="tool">Get Started</button>
+  </div>
+</header>
+
+<!-- ===================== HOME VIEW ===================== -->
+<main class="view" id="view-home">
+
+  <section class="hero container">
+    <div class="hero-grid">
+      <div class="hero-copy pf-rise">
+        <div class="badge-pill">
+          <i data-lucide="sparkles" class="badge-icon"></i>
+          One workspace, every file
+        </div>
+        <h1 class="hero-title">Powerful tools for<br>every file.</h1>
+        <p class="hero-sub">Convert PDFs, generate documents, remove backgrounds, compress images and enhance quality — all in one simple workspace.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg" data-nav="tool">
+            Start Creating Free <i data-lucide="arrow-right"></i>
+          </button>
+          <button class="btn btn-outline btn-lg" data-nav="home">Explore Tools</button>
+        </div>
+      </div>
+
+      <div class="hero-visual pf-rise pf-rise-delay">
+        <div class="visual-card">
+          <div class="visual-line"></div>
+          <div class="flow-gate">
+            <i data-lucide="wand-2"></i>
+          </div>
+          <div class="flow-track">
+            <span class="flow-badge" style="animation-delay:0s">.JPG</span>
+            <span class="flow-badge" style="animation-delay:1.4s">.PDF</span>
+            <span class="flow-badge" style="animation-delay:2.8s">.PNG</span>
+            <span class="flow-badge" style="animation-delay:4.2s">.WEBP</span>
+          </div>
+          <span class="visual-caption">input → forge → output</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-row">
+    <div class="container trust-row-inner">
+      <div class="trust-item"><i data-lucide="shield"></i> Server-side-only credentials</div>
+      <div class="trust-item"><i data-lucide="refresh-cw"></i> Automatic temp-file cleanup</div>
+      <div class="trust-item"><i data-lucide="layers"></i> PDF · JPG · PNG · WEBP</div>
+    </div>
+  </div>
+
+  <section class="tools-section container" id="features">
+    <div class="section-heading">
+      <h2>Every tool, one workspace</h2>
+      <p>Each tool below runs fully in your browser — nothing is uploaded to a server.</p>
+    </div>
+    <div class="tools-grid">
+
+      <div class="tool-card tool-card-live" data-nav="tool">
+        <div class="tool-icon"><i data-lucide="wand-2"></i></div>
+        <h3>Remove Background</h3>
+        <p>Cut out a solid or near-uniform background using color-based edge detection.</p>
+        <div class="tool-card-footer">
+          <span class="tool-format">PNG · JPG · WEBP</span>
+          <span class="tool-cta">Use tool <i data-lucide="arrow-right"></i></span>
+        </div>
+      </div>
+
+      <div class="tool-card tool-card-live" data-nav="compress">
+        <div class="tool-icon"><i data-lucide="minimize-2"></i></div>
+        <h3>Image Compressor</h3>
+        <p>Shrink file size with a real quality and resize trade-off.</p>
+        <div class="tool-card-footer">
+          <span class="tool-format">PNG · JPG · WEBP</span>
+          <span class="tool-cta">Use tool <i data-lucide="arrow-right"></i></span>
+        </div>
+      </div>
+
+      <div class="tool-card tool-card-live" data-nav="pdfconvert">
+        <div class="tool-icon"><i data-lucide="file-text"></i></div>
+        <h3>Convert to PDF</h3>
+        <p>Combine JPG, PNG or WEBP images into a single downloadable PDF.</p>
+        <div class="tool-card-footer">
+          <span class="tool-format">JPG · PNG · WEBP → PDF</span>
+          <span class="tool-cta">Use tool <i data-lucide="arrow-right"></i></span>
+        </div>
+      </div>
+
+      <div class="tool-card tool-card-soon">
+        <div class="tool-icon"><i data-lucide="maximize-2"></i></div>
+        <h3>Image Upscaler</h3>
+        <p>Increase resolution up to 4x with detail enhancement.</p>
+        <div class="tool-card-footer">
+          <span class="tool-format">PNG · JPG · WEBP</span>
+          <span class="badge-soon">Coming soon</span>
+        </div>
+      </div>
+
+      <div class="tool-card tool-card-soon">
+        <div class="tool-icon"><i data-lucide="layers"></i></div>
+        <h3>PDF Generator</h3>
+        <p>Compose sections, headings and images into a document.</p>
+        <div class="tool-card-footer">
+          <span class="tool-format">Output: PDF</span>
+          <span class="badge-soon">Coming soon</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="steps-section">
+    <div class="container steps-grid">
+      <div class="step">
+        <span class="step-num">01</span>
+        <h3>Upload</h3>
+        <p>Drop a file or browse from your device.</p>
+      </div>
+      <div class="step">
+        <span class="step-num">02</span>
+        <h3>Configure</h3>
+        <p>Pick the output, quality, and format you need.</p>
+      </div>
+      <div class="step">
+        <span class="step-num">03</span>
+        <h3>Download</h3>
+        <p>Get the finished file, ready to use.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== BACKGROUND REMOVER VIEW ===================== -->
+<main class="view" id="view-tool" hidden>
+  <div class="container-narrow tool-page">
+    <button class="back-link" data-nav="home">← Back to tools</button>
+
+    <div class="tool-header">
+      <div class="tool-icon-lg"><i data-lucide="wand-2"></i></div>
+      <div>
+        <h1>Remove Background</h1>
+        <p class="tool-sub">Upload an image and cut out a solid or near-uniform background.</p>
+        <span class="tool-meta">Supports: PNG · JPG · WEBP — max 15 MB · best on plain backgrounds</span>
+      </div>
+    </div>
+
+    <div class="workspace-grid">
+      <div class="workspace-left">
+
+        <div class="upload-zone" id="bg-upload-zone">
+          <div class="upload-icon"><i data-lucide="upload"></i></div>
+          <p class="upload-title">Drop your file here</p>
+          <p class="upload-sub">or browse from your computer</p>
+          <button class="btn btn-primary" id="bg-browse-btn">Browse files</button>
+          <input type="file" id="bg-file-input" accept="image/*" hidden />
+          <p class="error-text" id="bg-error" hidden></p>
+        </div>
+
+        <div class="file-panel" id="bg-file-panel" hidden>
+          <div class="file-panel-header">
+            <div class="file-panel-info">
+              <i data-lucide="image"></i>
+              <div>
+                <p class="file-name" id="bg-file-name"></p>
+                <p class="file-sub" id="bg-file-sub"></p>
+              </div>
+            </div>
+            <button class="remove-btn" id="bg-remove-file"><i data-lucide="x"></i></button>
+          </div>
+
+          <div class="compare-grid">
+            <div class="compare-pane">
+              <span class="compare-label">BEFORE</span>
+              <canvas id="bg-preview-canvas" class="preview-canvas"></canvas>
+            </div>
+            <div class="compare-pane checkerboard">
+              <span class="compare-label compare-label-dark">AFTER</span>
+              <div class="status-block" id="bg-status-idle">
+                <p>Tune options, then run removal</p>
+              </div>
+              <div class="status-block" id="bg-status-processing" hidden>
+                <div class="spinner"></div>
+                <p>Processing…</p>
+              </div>
+              <img id="bg-result-img" class="result-img" hidden />
+            </div>
+          </div>
+
+          <div class="color-row">
+            <span>Background color:</span>
+            <span class="color-swatch" id="bg-color-swatch"></span>
+            <span class="color-tag" id="bg-color-tag">auto-detected</span>
+            <span class="color-hint">Click the "before" image to pick a different spot</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="controls-panel">
+        <h2 class="controls-title"><i data-lucide="settings-2"></i> Output options</h2>
+
+        <div class="field">
+          <div class="field-label-row">
+            <label class="field-label">Sensitivity</label>
+            <span class="field-value" id="bg-tolerance-value">42%</span>
+          </div>
+          <input type="range" id="bg-tolerance" min="5" max="90" value="42" class="slider" />
+          <p class="field-hint">Higher removes a wider range of similar shades — raise it for slightly uneven backgrounds, lower it if it starts eating into the subject.</p>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Composite as</label>
+          <div class="radio-group" id="bg-mode-group">
+            <label class="radio-option active" data-value="transparent">
+              <input type="radio" name="bgMode" value="transparent" checked />
+              <span>Transparent</span>
+            </label>
+            <label class="radio-option" data-value="white">
+              <input type="radio" name="bgMode" value="white" />
+              <span>White</span>
+            </label>
+            <label class="radio-option" data-value="custom">
+              <input type="radio" name="bgMode" value="custom" />
+              <span>Custom color</span>
+              <input type="color" id="bg-custom-color" value="#6366f1" class="color-input" />
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Output format</label>
+          <div class="segmented" id="bg-format-group">
+            <button class="segmented-btn active" data-value="png">PNG</button>
+            <button class="segmented-btn" data-value="jpg">JPG</button>
+          </div>
+          <p class="field-hint" id="bg-jpg-note" hidden>JPG has no transparency — this will flatten onto white.</p>
+        </div>
+
+        <button class="btn btn-primary btn-block" id="bg-run-btn" disabled>Remove Background</button>
+
+        <div class="result-actions" id="bg-result-actions" hidden>
+          <a class="btn btn-primary btn-block" id="bg-download-btn" download>
+            <i data-lucide="download"></i> Download
+          </a>
+          <button class="btn btn-outline btn-block" id="bg-rerun-btn">
+            <i data-lucide="refresh-cw"></i> Re-run with new settings
+          </button>
+          <button class="btn btn-text" id="bg-reset-btn">Start over with a new file</button>
+        </div>
+
+        <p class="error-text" id="bg-run-error" hidden></p>
+
+        <div class="note-row">
+          <i data-lucide="shield"></i>
+          <p>This uses color-based edge detection, not an AI model — it works best on solid or near-uniform backgrounds. Busy or textured backgrounds will be a rougher cut.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ===================== PDF CONVERTER VIEW ===================== -->
+<main class="view" id="view-pdfconvert" hidden>
+  <div class="container-narrow tool-page">
+    <button class="back-link" data-nav="home">← Back to tools</button>
+
+    <div class="tool-header">
+      <div class="tool-icon-lg"><i data-lucide="file-text"></i></div>
+      <div>
+        <h1>Convert to PDF</h1>
+        <p class="tool-sub">Combine one or more images into a single PDF — processed entirely in your browser.</p>
+        <span class="tool-meta">Supports: JPG · PNG · WEBP — up to 20 files, 15 MB each</span>
+      </div>
+    </div>
+
+    <div class="workspace-grid">
+      <div class="workspace-left">
+
+        <div class="upload-zone upload-zone-compact" id="pdf-upload-zone">
+          <div class="upload-icon"><i data-lucide="upload"></i></div>
+          <p class="upload-title">Drop images here</p>
+          <p class="upload-sub">or browse from your computer — add as many as you need</p>
+          <button class="btn btn-primary" id="pdf-browse-btn">Browse files</button>
+          <input type="file" id="pdf-file-input" accept="image/jpeg,image/png,image/webp" multiple hidden />
+        </div>
+
+        <p class="error-text" id="pdf-error" hidden></p>
+
+        <div class="file-list" id="pdf-file-list"></div>
+      </div>
+
+      <div class="controls-panel">
+        <h2 class="controls-title"><i data-lucide="settings-2"></i> PDF options</h2>
+
+        <div class="field">
+          <label class="field-label">Page size</label>
+          <div class="segmented segmented-3" id="pdf-pagesize-group">
+            <button class="segmented-btn active" data-value="a4">A4</button>
+            <button class="segmented-btn" data-value="letter">Letter</button>
+            <button class="segmented-btn" data-value="fit">Fit image</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label-row">
+            <label class="field-label">Image quality</label>
+            <span class="field-value" id="pdf-quality-value">85%</span>
+          </div>
+          <input type="range" id="pdf-quality" min="10" max="100" value="85" class="slider" />
+        </div>
+
+        <label class="toggle-row" id="pdf-margin-row">
+          <span>Add page margin</span>
+          <input type="checkbox" id="pdf-margin" checked />
+        </label>
+
+        <button class="btn btn-primary btn-block" id="pdf-convert-btn" disabled>Convert to PDF</button>
+
+        <div class="result-actions" id="pdf-result-actions" hidden>
+          <div class="result-stat-row">
+            <i data-lucide="check-circle-2"></i>
+            <span id="pdf-result-summary"></span>
+          </div>
+          <a class="btn btn-primary btn-block" id="pdf-download-btn" download="pixelforge-output.pdf">
+            <i data-lucide="download"></i> Download PDF
+          </a>
+          <button class="btn btn-outline btn-block" id="pdf-reset-btn">
+            <i data-lucide="refresh-cw"></i> Convert another set
+          </button>
+        </div>
+
+        <p class="error-text" id="pdf-run-error" hidden></p>
+
+        <div class="note-row">
+          <i data-lucide="shield"></i>
+          <p>Conversion runs fully in your browser — files never leave your device.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ===================== COMPRESSOR VIEW ===================== -->
+<main class="view" id="view-compress" hidden>
+  <div class="container-narrow tool-page">
+    <button class="back-link" data-nav="home">← Back to tools</button>
+
+    <div class="tool-header">
+      <div class="tool-icon-lg"><i data-lucide="minimize-2"></i></div>
+      <div>
+        <h1>Image Compressor</h1>
+        <p class="tool-sub">Re-encode an image at a lower quality and/or size — processed entirely in your browser.</p>
+        <span class="tool-meta">Supports: JPG · PNG · WEBP — max 25 MB</span>
+      </div>
+    </div>
+
+    <div class="workspace-grid">
+      <div class="workspace-left">
+
+        <div class="upload-zone" id="cmp-upload-zone">
+          <div class="upload-icon"><i data-lucide="upload"></i></div>
+          <p class="upload-title">Drop your file here</p>
+          <p class="upload-sub">or browse from your computer</p>
+          <button class="btn btn-primary" id="cmp-browse-btn">Browse files</button>
+          <input type="file" id="cmp-file-input" accept="image/jpeg,image/png,image/webp" hidden />
+          <p class="error-text" id="cmp-error" hidden></p>
+        </div>
+
+        <div class="file-panel" id="cmp-file-panel" hidden>
+          <div class="file-panel-header">
+            <div class="file-panel-info">
+              <i data-lucide="image"></i>
+              <div>
+                <p class="file-name" id="cmp-file-name"></p>
+                <p class="file-sub" id="cmp-file-sub"></p>
+              </div>
+            </div>
+            <button class="remove-btn" id="cmp-remove-file"><i data-lucide="x"></i></button>
+          </div>
+
+          <div class="compare-grid">
+            <div class="compare-pane">
+              <span class="compare-label">ORIGINAL</span>
+              <img id="cmp-original-img" class="result-img" />
+              <span class="size-badge" id="cmp-original-size"></span>
+            </div>
+            <div class="compare-pane compare-pane-muted">
+              <span class="compare-label compare-label-accent">COMPRESSED</span>
+              <div class="status-block" id="cmp-status-idle">
+                <p>Set your options, then compress</p>
+              </div>
+              <div class="status-block" id="cmp-status-processing" hidden>
+                <div class="spinner"></div>
+                <p>Compressing…</p>
+              </div>
+              <img id="cmp-result-img" class="result-img" hidden />
+              <span class="size-badge" id="cmp-result-size" hidden></span>
+            </div>
+          </div>
+
+          <div class="stats-row" id="cmp-stats-row" hidden>
+            <div class="stat">
+              <span class="stat-label">Original</span>
+              <span class="stat-value" id="cmp-stat-original"></span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Compressed</span>
+              <span class="stat-value" id="cmp-stat-compressed"></span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Reduction</span>
+              <span class="stat-value" id="cmp-stat-reduction"></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="controls-panel">
+        <h2 class="controls-title"><i data-lucide="settings-2"></i> Compression</h2>
+
+        <div class="field">
+          <label class="field-label">Level</label>
+          <div class="segmented segmented-4" id="cmp-preset-group">
+            <button class="segmented-btn" data-value="low">Low</button>
+            <button class="segmented-btn active" data-value="medium">Medium</button>
+            <button class="segmented-btn" data-value="high">High</button>
+            <button class="segmented-btn" data-value="custom">Custom</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label-row">
+            <label class="field-label">Quality</label>
+            <span class="field-value" id="cmp-quality-value">70%</span>
+          </div>
+          <input type="range" id="cmp-quality" min="10" max="100" value="70" class="slider" />
+          <p class="field-hint" id="cmp-png-note" hidden>PNG output is lossless — quality doesn't apply. Use resize below to shrink PNGs.</p>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Output format</label>
+          <div class="segmented" id="cmp-format-group">
+            <button class="segmented-btn active" data-value="jpg">JPG</button>
+            <button class="segmented-btn" data-value="webp">WEBP</button>
+            <button class="segmented-btn" data-value="png">PNG</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label">Resize</label>
+          <select id="cmp-resize" class="select-input">
+            <option value="original">Original size</option>
+            <option value="2000">Max 2000px</option>
+            <option value="1600">Max 1600px</option>
+            <option value="1200">Max 1200px</option>
+          </select>
+        </div>
+
+        <button class="btn btn-primary btn-block" id="cmp-compress-btn" disabled>Compress Image</button>
+
+        <div class="result-actions" id="cmp-result-actions" hidden>
+          <a class="btn btn-primary btn-block" id="cmp-download-btn" download>
+            <i data-lucide="download"></i> Download
+          </a>
+          <button class="btn btn-outline btn-block" id="cmp-rerun-btn">
+            <i data-lucide="refresh-cw"></i> Re-run with new settings
+          </button>
+          <button class="btn btn-text" id="cmp-reset-btn">Start over with a new file</button>
+        </div>
+
+        <p class="error-text" id="cmp-run-error" hidden></p>
+
+        <div class="note-row">
+          <i data-lucide="shield"></i>
+          <p>Compression runs fully in your browser — files never leave your device.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <span class="footer-copy">© 2026 PixelForge — proof-of-concept preview</span>
+    <div class="footer-links">
+      <span>Privacy</span>
+      <span>Terms</span>
+      <span>Contact</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/utils.js"></script>
+<script src="js/pdf-tool.js"></script>
+<script src="js/bg-tool.js"></script>
+<script src="js/compress-tool.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
